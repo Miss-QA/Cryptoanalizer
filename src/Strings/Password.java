@@ -2,7 +2,7 @@ package Strings;
 
 public class Password {
     public static void main(String[] args) {
-        String password = "Ollga705#";
+        String password = "ollga705";
         System.out.println("Password '" + password + "': " + checkPassword(password));
     }
 
