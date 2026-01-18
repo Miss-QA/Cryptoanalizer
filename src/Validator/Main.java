@@ -12,7 +12,7 @@ public class Main {
         checker.add(new SpecialSymbolsValidator());
 
         try {
-            checker.validate("olga123");
+            checker.validate("Олlga123");
         } catch (ValidatorException e) {
             for (String error : e.getErrors()) {
                 System.out.println(error);
